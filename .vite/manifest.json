@@ -11,7 +11,7 @@
     "name": "rolldown-runtime"
   },
   "app/AmbientPlayer.tsx": {
-    "file": "_next/static/chunks/AmbientPlayer-DGqMfJgT.js",
+    "file": "_next/static/chunks/AmbientPlayer-BeKdfCHa.js",
     "name": "AmbientPlayer",
     "src": "app/AmbientPlayer.tsx",
     "isDynamicEntry": true,
@@ -31,7 +31,7 @@
     ]
   },
   "node_modules/.pnpm/vinext@1.0.0-beta.2_@vitejs_93f6fd6c708956198cb05a5cfe3fd3ab/node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-DWnHzcq4.js",
+    "file": "_next/static/chunks/layout-segment-context-DcICwzy4.js",
     "name": "layout-segment-context",
     "src": "node_modules/.pnpm/vinext@1.0.0-beta.2_@vitejs_93f6fd6c708956198cb05a5cfe3fd3ab/node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -42,7 +42,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-aJhox7KO.js",
+    "file": "_next/static/chunks/index-BaGcMXiS.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
